@@ -444,3 +444,8 @@ at,bot,ticker,side,price,shares,pnl,held_bars,trigger
 2026-12-01T14:30:00Z,Chimera,CBRS,cover,124.5849,0.90706,-22.793,2,hard stop
 2026-12-01T16:30:00Z,Chimera,CBRS,buy,123.8348,0.58782,,,dip
 2026-12-01T17:30:00Z,Chimera,CBRS,buy,117.8736,0.61158,,,dip
+2026-12-02T14:30:00Z,Chimera,CBRS,buy,116.2632,0.6167,,,dip
+2026-12-02T15:30:00Z,Chimera,CBRS,sell,119.0812,0.61158,0.727,6,target
+2026-12-02T15:30:00Z,Chimera,CBRS,sell,119.0812,0.6167,1.7263,1,target
+2026-12-02T15:30:00Z,Chimera,CBRS,buy,119.1288,0.61049,,,dip
+2026-12-02T15:30:00Z,Chimera,CBRS,short,119.0812,0.61071,,,rally
