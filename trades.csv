@@ -548,3 +548,5 @@ at,bot,ticker,side,price,shares,pnl,held_bars,trigger
 2026-12-17T14:30:00Z,Chimera,CBRS,short,139.4471,0.2818,,,rally
 2026-12-17T19:30:00Z,Chimera,CBRS,cover,142.0084,0.65072,-9.1571,9,hard stop
 2026-12-17T19:30:00Z,Chimera,CBRS,short,141.9516,0.55032,,,rally
+2026-12-18T16:30:00Z,Chimera,CBRS,short,143.4713,0.54271,,,rally
+2026-12-18T17:57:14Z,Chimera,CBRS,cover,142.9386,0.2818,-0.9947,13,stale
